@@ -45,7 +45,7 @@
     "@capacitor/ios": "^8.6.2",
     "@capacitor/share": "^8.0.3",
     "@fontsource/arimo": "^5.3.0",
-    "@fontsource/caladea": "^5.3.0",
+    "@fontsource/caladea": "^6.0.0",
     "@fontsource/carlito": "^5.3.0",
     "@fontsource/courier-prime": "^5.3.0",
     "@fontsource/cousine": "^5.3.0",
